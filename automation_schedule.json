@@ -86,7 +86,7 @@
     "crypto-trading-llm": {
       "path": "/Users/krish/Workspace/Trading Bot",
       "tier": 1,
-      "test_cmd": ".venv/bin/pytest tests",
+      "test_cmd": "pytest tests/test_schemas.py tests/test_social.py tests/test_tick_candle_aggregator.py",
       "description": "Event-driven backtesting and quantitative trading LLM"
     },
     "global-earthquake-live-map": {

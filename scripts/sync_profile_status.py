@@ -47,7 +47,7 @@ def render_status_section(
         "",
         "| Metric | Active Configuration |",
         "| :--- | :--- |",
-        f"| **Active Quarter** | `{quarter_key}` — {quarter.get('theme', 'Ecosystem Engineering')} |",
+        f"| **Active Quarter** | `{quarter_key}` — {quarter.get('theme') or quarter.get('name', 'Ecosystem Engineering')} |",
         f"| **Primary Focus** | {primary} |",
         f"| **Secondary Maintenance** | {secondary} |",
         f"| **Daily Cadence ({weekday})** | **{archetype.get('name', 'Engineering')}** — {archetype.get('deliverables', '')} |",

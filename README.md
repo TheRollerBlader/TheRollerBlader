@@ -66,10 +66,10 @@ m......-....................:..-%     . Lines of Code on GitHub: 148,520 ( 174,8
 
 | Metric | Active Configuration |
 | :--- | :--- |
-| **Active Quarter** | `Q1` — Ecosystem Engineering |
+| **Active Quarter** | `Q1` — Year 1 Q1 (Nov 2026 - Jan 2027): Flagship AI & Vision Foundations |
 | **Primary Focus** | `SignBridge`, `frc-vision-scout` |
 | **Secondary Maintenance** | `TheRollerBlader`, `rocky`, `flood-alert` |
-| **Daily Cadence (Saturday)** | **Type Safety, Linting & Polish** — Strict type-checking (noImplicitAny), docstrings, error boundaries, styling |
+| **Daily Cadence (Sunday)** | **CI/CD, Workflows & Docs** — GitHub Actions workflows, README setup guides, architecture diagrams |
 | **Tracked Repositories** | 22 repositories |
-| **Last Synced** | `2026-11-28` |
+| **Last Synced** | `2026-11-29` |
 <!-- AUTOMATION_STATUS:END -->
