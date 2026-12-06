@@ -20,6 +20,14 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Install verification dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest
+
+      - name: Run orchestrator and sync unit tests
+        run: pytest tests/ -v
+
       - name: Sync Roadmap Status & Validate README
         run: |
           python scripts/sync_profile_status.py

@@ -69,7 +69,7 @@ m......-....................:..-%     . Lines of Code on GitHub: 148,520 ( 174,8
 | **Active Quarter** | `Q1` — Year 1 Q1 (Nov 2026 - Jan 2027): Flagship AI & Vision Foundations |
 | **Primary Focus** | `SignBridge`, `frc-vision-scout` |
 | **Secondary Maintenance** | `TheRollerBlader`, `rocky`, `flood-alert` |
-| **Daily Cadence (Friday)** | **Testing & Verification** — Vitest/Pytest unit suites, mock data fixtures, boundary condition assertions |
+| **Daily Cadence (Sunday)** | **CI/CD, Workflows & Docs** — GitHub Actions workflows, README setup guides, architecture diagrams |
 | **Tracked Repositories** | 22 repositories |
-| **Last Synced** | `2026-12-04` |
+| **Last Synced** | `2026-12-06` |
 <!-- AUTOMATION_STATUS:END -->
