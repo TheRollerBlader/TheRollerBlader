@@ -5,13 +5,12 @@ Unit and integration tests for TheRollerBlader autonomous daily engineering engi
 import os
 import sys
 import datetime
-import pytest
 
 # Add parent directory and scripts directory to sys.path
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(BASE_DIR, "scripts"))
 
-from agent_daily_worker import (
+from agent_daily_worker import (  # noqa: E402
     load_schedule,
     get_current_quarter,
     determine_todays_target,
@@ -19,7 +18,6 @@ from agent_daily_worker import (
     get_rotating_repositories,
     load_environment,
     generate_fallback_deliverable,
-    push_with_retry,
     SCHEDULE_PATH,
 )
 
